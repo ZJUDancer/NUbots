@@ -1,0 +1,36 @@
+nuclear_role(
+  extension::FileWatcher # Watches configuration files for changes
+  support::SignalCatcher # Allows for graceful shutdown
+  support::logging::ConsoleLogHandler # `log()` calls show in the console filtered for log level
+  support::configuration::SoccerConfig # Field description
+  support::configuration::GlobalConfig
+  network::RobotCommunication
+  vision::Yolo
+  localisation::FieldLocalisationSRIF
+  localisation::BallLocalisation
+  localisation::RobotLocalisation
+  extension::Director
+  actuation::Servos
+  skill::SimK1Walk
+  skill::SimK1Kick
+  skill::SimK1GetUp
+  skill::Look
+  planning::PlanWalkPath
+  planning::PlanLook
+  planning::PlanKick
+  planning::GetUpPlanner
+  strategy::FallRecovery
+  strategy::StandStill
+  strategy::WalkToFieldPosition
+  strategy::StrategiseLook
+  strategy::WalkToBall
+  strategy::FindObject
+  purpose::Soccer
+  purpose::FieldPlayer
+  purpose::Goalie
+  purpose::Attack
+  purpose::ReadyAttack
+  purpose::Defend
+  purpose::Support
+  platform::RCSSServerMJ
+)
